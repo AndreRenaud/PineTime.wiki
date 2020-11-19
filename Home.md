@@ -6,14 +6,8 @@ Welcome to the PineTime wiki!
 # Setting up the tools (Linux & MacOS)
 * install openocd
   * Can be found at http://openocd.org
-  * MacOS
-    ```sh
-    % brew install openocd
-    ```
-  * Linux
-    ```sh
-    % sudo apt install openocd
-    ```
+    * Needs to be a new version, try the ones from xpack - https://github.com/xpack-dev-tools/openocd-xpack/releases
+ 
 * install the SDK
   ```sh
   % wget https://www.nordicsemi.com/-/media/Software-and-other-downloads/SDKs/nRF5/Binaries/nRF5SDK1702d674dde.zip
