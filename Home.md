@@ -28,7 +28,8 @@ Welcome to the PineTime wiki!
   source [find target/nrf52.cfg]
   init
   EOF
-* Check that OpenOCD can talk to the hardware by dumping the INFO.PART register located at address 0x10000100. It should read back as 0x52823
+* Check that OpenOCD can talk to the hardware by dumping the INFO.PART register located at address 0x10000100. It should read back as 0x52832
+  ```sh
   % openocd -f nrf52.cfg -c "mdw 0x10000100 ; exit"
   Open On-Chip Debugger 0.10.0
   Licensed under GNU GPL v2
