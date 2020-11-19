@@ -1,7 +1,8 @@
 Welcome to the PineTime wiki!
 
 # Useful links
-* https://infocenter.nordicsemi.com/pdf/nRF52832_PS_v1.1.pdf
+* CPU datasheet: https://infocenter.nordicsemi.com/pdf/nRF52832_PS_v1.1.pdf
+* PineTime wiring guide: https://wiki.pine64.org/wiki/PineTime_Devkit_Wiring
 
 # Setting up the tools (Linux & MacOS)
 * install openocd
@@ -48,5 +49,6 @@ Welcome to the PineTime wiki!
   ```
 # Blinky Light Example
 * .c,.ld,gcc command line
-* nrfjprog
-*
+  ```sh
+  % make -C blinky program
+  ```
